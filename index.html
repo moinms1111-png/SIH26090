@@ -63,6 +63,15 @@
     .solution-tech-panel .tech-list{margin-top:18px}
     .solution-tech-panel .tech-card{box-shadow:none}
 
+    /* APP SCREENSHOTS */
+    .app-screenshots{background:#eee7dc}
+    .screenshot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .screenshot-card{padding:14px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+    .screenshot-card img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;object-position:top center;border-radius:12px;background:#f7f3ec}
+    .screenshot-card figcaption{padding:12px 4px 2px;font-size:13px;font-weight:750;color:var(--muted);text-align:center}
+    @media(max-width:760px){.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:450px){.screenshot-grid{grid-template-columns:1fr}.screenshot-card img{max-height:none}}
+
     /* FEASIBILITY + MVP */
     .feasibility-mvp{background:#eee7dc}
     .feasibility-mvp .mvp-road{margin-top:24px}
@@ -288,6 +297,7 @@
         <a href="#problem">Problem</a>
         <a href="#solution">Solution</a>
         <a href="#technology">Technology</a>
+        <a href="#app-screenshots">App Screenshots</a>
         <a href="#feasibility">Feasibility</a>
         <a href="#mvp">Road to MVP</a>
         <a href="#impact">Impact</a>
@@ -577,6 +587,43 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <section class="app-screenshots" id="app-screenshots">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">App preview</div>
+          <h2>See the app in action.</h2>
+          <p>Explore screenshots of the application interface and the experience built for simple, accessible community and artisan workflows.</p>
+        </div>
+
+        <div class="screenshot-grid">
+          <figure class="screenshot-card">
+            <img src="1.jpeg" alt="App screenshot 1" loading="lazy">
+            <figcaption>App Screen 01</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="2.jpeg" alt="App screenshot 2" loading="lazy">
+            <figcaption>App Screen 02</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="3.jpeg" alt="App screenshot 3" loading="lazy">
+            <figcaption>App Screen 03</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="4.jpeg" alt="App screenshot 4" loading="lazy">
+            <figcaption>App Screen 04</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="5.jpeg" alt="App screenshot 5" loading="lazy">
+            <figcaption>App Screen 05</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="6.jpeg" alt="App screenshot 6" loading="lazy">
+            <figcaption>App Screen 06</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
